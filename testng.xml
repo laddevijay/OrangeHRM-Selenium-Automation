@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Funsctional testing Suite">
+<listeners>
+    <listener class-name="com.orangehrm.listeners.TestListener"/>
+</listeners>
+  <test thread-count="11" parallel="methods" name="Test">
+    <classes>
+      <class name="com.orangehrm.ui.testcases.TS000_DemoTests"/>
+      <class name="com.orangehrm.ui.testcases.TS002_HomePageTests"/>
+      <class name="com.orangehrm.ui.testcases.TS001_LoginPageTests"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

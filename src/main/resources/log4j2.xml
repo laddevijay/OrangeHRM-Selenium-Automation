@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+
+	<Properties>
+		<Property name="log-path">logs</Property>
+		<Property name="pattern">%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} -
+			%msg%n</Property>
+	</Properties>
+
+	<Appenders>
+
+
+		<Console name="Console">
+		<PatternLayout pattern="%d{HH:mm:ss} [%-5t] %-5level - %msg%n" />
+		</Console>
+
+		<!-- Application Log (INFO, DEBUG, WARN) -->
+		<RollingFile name="AppFile"
+			fileName="${log-path}/app.log"
+			filePattern="${log-path}/app-%d{yyyy-MM-dd}-%i.log.gz">
+			<PatternLayout pattern="${pattern}" />
+			<Policies>
+				<TimeBasedTriggeringPolicy />
+				<SizeBasedTriggeringPolicy size="10 MB" />
+			</Policies>
+			<ThresholdFilter level="ERROR" onMatch="DENY" onMismatch="ACCEPT" />
+		</RollingFile>
+
+		<!-- Error Log (ERROR, FATAL only) -->
+		<RollingFile name="ErrorFile"
+			fileName="${log-path}/error.log"
+			filePattern="${log-path}/error-%d{yyyy-MM-dd}-%i.log.gz">
+			<PatternLayout pattern="${pattern}" />
+			<Policies>
+				<TimeBasedTriggeringPolicy />
+				<SizeBasedTriggeringPolicy size="10 MB" />
+			</Policies>
+			<ThresholdFilter level="ERROR" onMatch="ACCEPT" onMismatch="DENY" />
+		</RollingFile>
+
+		<!-- Async wrapper -->
+		<Async name="Async">
+			<AppenderRef ref="AppFile" />
+			<AppenderRef ref="ErrorFile" />
+			<AppenderRef ref="Console" />
+		</Async>
+
+	</Appenders>
+
+	<Loggers>
+
+		<!-- Reduce Selenium noise -->
+		<Logger name="org.openqa.selenium" level="WARN" />
+
+		<!-- Your framework logs -->
+		<Logger name="com.orangehrm" level="DEBUG" additivity="false">
+			<AppenderRef ref="Async" />
+		</Logger>
+
+		<!-- Root -->
+		<Root level="INFO">
+			<AppenderRef ref="Async" />
+		</Root>
+
+	</Loggers>
+
+</Configuration>

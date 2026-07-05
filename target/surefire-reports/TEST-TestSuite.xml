@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="TestSuite" time="88.955" tests="11" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\vijay\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\vijay\eclipse-workspace\com.orangehrm\target\test-classes;C:\Users\vijay\eclipse-workspace\com.orangehrm\target\classes;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-java\4.41.0\selenium-java-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-api\4.41.0\selenium-api-4.41.0.jar;C:\Users\vijay\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.41.0\selenium-chrome-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.41.0\selenium-chromium-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-json\4.41.0\selenium-json-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.41.0\selenium-manager-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.41.0\selenium-devtools-v143-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v144\4.41.0\selenium-devtools-v144-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v145\4.41.0\selenium-devtools-v145-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.41.0\selenium-edge-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.41.0\selenium-firefox-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-http\4.41.0\selenium-http-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.41.0\selenium-ie-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.41.0\selenium-remote-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\vijay\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\vijay\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\vijay\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-api\1.59.0\opentelemetry-api-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-context\1.59.0\opentelemetry-context-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-common\1.59.0\opentelemetry-common-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.59.0\opentelemetry-exporter-logging-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.59.0\opentelemetry-sdk-common-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.59.0\opentelemetry-sdk-extension-autoconfigure-spi-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.59.0\opentelemetry-sdk-extension-autoconfigure-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.59.0\opentelemetry-sdk-trace-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.59.0\opentelemetry-sdk-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.59.0\opentelemetry-sdk-metrics-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.59.0\opentelemetry-sdk-logs-1.59.0.jar;C:\Users\vijay\.m2\repository\net\bytebuddy\byte-buddy\1.18.5\byte-buddy-1.18.5.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-os\4.41.0\selenium-os-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.41.0\selenium-safari-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-support\4.41.0\selenium-support-4.41.0.jar;C:\Users\vijay\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\vijay\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\vijay\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\vijay\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\vijay\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\vijay\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\vijay\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\vijay\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\vijay\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\vijay\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\vijay\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\vijay\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\vijay\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\vijay\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\vijay\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\vijay\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\vijay\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\vijay\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\vijay\.m2\repository\ru\yandex\qatools\ashot\ashot\1.5.4\ashot-1.5.4.jar;C:\Users\vijay\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\vijay\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\vijay\.m2\repository\commons-codec\commons-codec\1.20.0\commons-codec-1.20.0.jar;C:\Users\vijay\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;C:\Users\vijay\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\vijay\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\vijay\.m2\repository\org\apache\poi\poi-ooxml\5.2.5\poi-ooxml-5.2.5.jar;C:\Users\vijay\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.5\poi-ooxml-lite-5.2.5.jar;C:\Users\vijay\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.0\xmlbeans-5.2.0.jar;C:\Users\vijay\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\vijay\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.4\log4j-api-2.25.4.jar;C:\Users\vijay\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.4\log4j-core-2.25.4.jar;C:\Users\vijay\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.20.0\log4j-slf4j2-impl-2.20.0.jar;C:\Users\vijay\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\vijay\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\vijay\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\vijay\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\vijay\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\vijay\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Users\vijay\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\vijay\AppData\Local\Temp\surefire14401372217425354863\surefirebooter-20260412005432922_3.jar C:\Users\vijay\AppData\Local\Temp\surefire14401372217425354863 2026-04-12T00-54-32_735-jvmRun1 surefire-20260412005432922_1tmp surefire_0-20260412005432922_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\vijay\eclipse-workspace\com.orangehrm\target\test-classes;C:\Users\vijay\eclipse-workspace\com.orangehrm\target\classes;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-java\4.41.0\selenium-java-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-api\4.41.0\selenium-api-4.41.0.jar;C:\Users\vijay\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.41.0\selenium-chrome-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.41.0\selenium-chromium-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-json\4.41.0\selenium-json-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.41.0\selenium-manager-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.41.0\selenium-devtools-v143-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v144\4.41.0\selenium-devtools-v144-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v145\4.41.0\selenium-devtools-v145-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.41.0\selenium-edge-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.41.0\selenium-firefox-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-http\4.41.0\selenium-http-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.41.0\selenium-ie-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.41.0\selenium-remote-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\vijay\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\vijay\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\vijay\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-api\1.59.0\opentelemetry-api-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-context\1.59.0\opentelemetry-context-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-common\1.59.0\opentelemetry-common-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.59.0\opentelemetry-exporter-logging-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.59.0\opentelemetry-sdk-common-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.59.0\opentelemetry-sdk-extension-autoconfigure-spi-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.59.0\opentelemetry-sdk-extension-autoconfigure-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.59.0\opentelemetry-sdk-trace-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.59.0\opentelemetry-sdk-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.59.0\opentelemetry-sdk-metrics-1.59.0.jar;C:\Users\vijay\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.59.0\opentelemetry-sdk-logs-1.59.0.jar;C:\Users\vijay\.m2\repository\net\bytebuddy\byte-buddy\1.18.5\byte-buddy-1.18.5.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-os\4.41.0\selenium-os-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.41.0\selenium-safari-driver-4.41.0.jar;C:\Users\vijay\.m2\repository\org\seleniumhq\selenium\selenium-support\4.41.0\selenium-support-4.41.0.jar;C:\Users\vijay\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\vijay\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\vijay\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\vijay\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\vijay\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\vijay\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\vijay\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\vijay\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\vijay\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\vijay\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\vijay\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\vijay\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\vijay\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\vijay\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\vijay\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\vijay\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\vijay\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\vijay\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\vijay\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\vijay\.m2\repository\ru\yandex\qatools\ashot\ashot\1.5.4\ashot-1.5.4.jar;C:\Users\vijay\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\vijay\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\vijay\.m2\repository\commons-codec\commons-codec\1.20.0\commons-codec-1.20.0.jar;C:\Users\vijay\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;C:\Users\vijay\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\vijay\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\vijay\.m2\repository\org\apache\poi\poi-ooxml\5.2.5\poi-ooxml-5.2.5.jar;C:\Users\vijay\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.5\poi-ooxml-lite-5.2.5.jar;C:\Users\vijay\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.0\xmlbeans-5.2.0.jar;C:\Users\vijay\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\vijay\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.4\log4j-api-2.25.4.jar;C:\Users\vijay\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.4\log4j-core-2.25.4.jar;C:\Users\vijay\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.20.0\log4j-slf4j2-impl-2.20.0.jar;C:\Users\vijay\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\vijay\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\vijay\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\vijay\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\vijay\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\vijay\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\vijay"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Users\vijay\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\vijay\eclipse-workspace\com.orangehrm"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\vijay\AppData\Local\Temp\surefire14401372217425354863\surefirebooter-20260412005432922_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.9+10-LTS"/>
+    <property name="webdriver.edge.driver" value="C:\Users\vijay\.cache\selenium\msedgedriver\win64\146.0.3856.109\msedgedriver.exe"/>
+    <property name="user.name" value="vijay"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.9+10"/>
+    <property name="localRepository" value="C:\Users\vijay\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\vijay\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="C:\Users\vijay\eclipse-workspace\com.orangehrm"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="webdriver.gecko.driver" value="C:\Users\vijay\.cache\selenium\geckodriver\win64\0.29.1\geckodriver.exe"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\vijay\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Users/vijay/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin/server;C:/Users/vijay/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Java\jdk-21\bin;C:\Program Files\Git\cmd;C:\Users\vijay\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.2\bin;C:\Users\vijay\OneDrive\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.9+10-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testLogin2" classname="com.orangehrm.ui.testcases.TS000_DemoTests" time="0.347">
+    <system-out><![CDATA[00:54:34 [main ] INFO  - Configuration loaded successfully.
+00:54:34 [main ] INFO  - Setting up WebDriver managers...
+00:54:34 [main ] INFO  - WebDriver managers setup complete.
+00:54:35 [TestNG-test-Test-8] INFO  - Fetching INVALID login data from Excel
+00:54:35 [TestNG-test-Test-8] INFO  - Reading data from sheet: InValidCredentials
+00:54:35 [TestNG-test-Test-8] INFO  - Reading Excel file: C:\Users\vijay\eclipse-workspace\com.orangehrm/src/test/resources/testdata/UserCredentials.xlsx | Sheet: InValidCredentials
+00:54:35 [TestNG-test-Test-1] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-1 ==========
+00:54:35 [TestNG-test-Test-3] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-3 ==========
+00:54:35 [TestNG-test-Test-6] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-6 ==========
+00:54:35 [TestNG-test-Test-9] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-9 ==========
+00:54:35 [TestNG-test-Test-3] INFO  - Browser: chrome
+00:54:35 [TestNG-test-Test-1] INFO  - Browser: chrome
+00:54:35 [TestNG-test-Test-6] INFO  - Browser: chrome
+00:54:35 [TestNG-test-Test-6] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:35 [TestNG-test-Test-3] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:35 [TestNG-test-Test-1] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:35 [TestNG-test-Test-9] INFO  - Browser: chrome
+00:54:35 [TestNG-test-Test-9] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:35 [TestNG-test-Test-6] INFO  - Implicit Wait: 10 seconds
+00:54:35 [TestNG-test-Test-1] INFO  - Implicit Wait: 10 seconds
+00:54:35 [TestNG-test-Test-10] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-10 ==========
+00:54:35 [TestNG-test-Test-9] INFO  - Implicit Wait: 10 seconds
+00:54:35 [TestNG-test-Test-3] INFO  - Implicit Wait: 10 seconds
+00:54:35 [TestNG-test-Test-1] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-1
+00:54:35 [TestNG-test-Test-10] INFO  - Browser: chrome
+00:54:35 [TestNG-test-Test-6] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-6
+00:54:35 [TestNG-test-Test-9] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-9
+00:54:35 [TestNG-test-Test-3] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-3
+00:54:35 [TestNG-test-Test-10] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:35 [TestNG-test-Test-5] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-5 ==========
+00:54:35 [TestNG-test-Test-10] INFO  - Implicit Wait: 10 seconds
+00:54:35 [TestNG-test-Test-5] INFO  - Browser: chrome
+00:54:35 [TestNG-test-Test-10] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-10
+00:54:35 [TestNG-test-Test-5] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:35 [TestNG-test-Test-5] INFO  - Implicit Wait: 10 seconds
+00:54:35 [TestNG-test-Test-2] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-2 ==========
+00:54:35 [TestNG-test-Test-2] INFO  - Browser: chrome
+00:54:35 [TestNG-test-Test-5] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-5
+00:54:35 [TestNG-test-Test-4] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-4 ==========
+00:54:35 [TestNG-test-Test-2] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:35 [TestNG-test-Test-4] INFO  - Browser: chrome
+00:54:35 [TestNG-test-Test-2] INFO  - Implicit Wait: 10 seconds
+00:54:35 [TestNG-test-Test-4] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:35 [TestNG-test-Test-2] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-2
+00:54:35 [TestNG-test-Test-4] INFO  - Implicit Wait: 10 seconds
+00:54:35 [TestNG-test-Test-4] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-4
+00:54:35 [TestNG-test-Test-7] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-7 ==========
+00:54:35 [TestNG-test-Test-7] INFO  - Browser: chrome
+00:54:35 [TestNG-test-Test-7] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:35 [TestNG-test-Test-7] INFO  - Implicit Wait: 10 seconds
+00:54:35 [TestNG-test-Test-7] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-7
+00:54:36 [TestNG-test-Test-8] INFO  - Successfully accessed sheet: InValidCredentials
+00:54:36 [TestNG-test-Test-8] DEBUG - Skipping header row
+00:54:36 [TestNG-test-Test-8] DEBUG - Reading STRING cell value
+00:54:36 [TestNG-test-Test-8] DEBUG - Reading STRING cell value
+00:54:36 [TestNG-test-Test-8] DEBUG - Row 1 data: [wrong, wrong]
+00:54:36 [TestNG-test-Test-8] DEBUG - Reading STRING cell value
+00:54:36 [TestNG-test-Test-8] DEBUG - Reading STRING cell value
+00:54:36 [TestNG-test-Test-8] DEBUG - Row 2 data: [wrongUser, wrongPassword]
+00:54:36 [TestNG-test-Test-8] INFO  - Total rows read (excluding header): 2
+00:54:36 [TestNG-test-Test-8] INFO  - Total records fetched: 2
+00:54:36 [TestNG-test-Test-8] DEBUG - Processing row 0: [wrong, wrong]
+00:54:36 [TestNG-test-Test-8] DEBUG - Processing row 1: [wrongUser, wrongPassword]
+00:54:36 [TestNG-test-Test-8] INFO  - Data successfully converted to DataProvider format
+00:54:36 [TestNG-test-Test-8] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-8 ==========
+00:54:36 [TestNG-test-Test-8] INFO  - Browser: chrome
+00:54:36 [TestNG-test-Test-8] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:54:36 [TestNG-test-Test-8] INFO  - Implicit Wait: 10 seconds
+00:54:36 [TestNG-test-Test-8] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-8
+00:54:47 [TestNG-test-Test-7] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:47 [TestNG-test-Test-7] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (f8a5bac41a0c256f9bd7ce8cb7a38007)
+00:54:47 [TestNG-test-Test-7] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (f8a5bac41a0c256f9bd7ce8cb7a38007)
+00:54:47 [TestNG-test-Test-4] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:47 [TestNG-test-Test-4] INFO  - Setting up page objects and performing login
+00:54:47 [TestNG-test-Test-4] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (0cd14ef1b4baf0b7a5ae49a8e15b0ca5)
+00:54:47 [TestNG-test-Test-4] INFO  - Performing login with user: Admin
+00:54:47 [TestNG-test-Test-4] INFO  - Typing started for locator: By.xpath: //input[@name='username'] with value: Admin
+00:54:48 [TestNG-test-Test-7] INFO  - Test started: verifyCompanyLogoDisplayed
+00:54:48 [TestNG-test-Test-7] DEBUG - Checking if company logo is displayed
+00:54:49 [TestNG-test-Test-2] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:49 [TestNG-test-Test-2] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (8e6c341287bfc7d371952f0bf52c4aa1)
+00:54:49 [TestNG-test-Test-2] DEBUG - Retrieving login page title
+00:54:49 [TestNG-test-Test-2] DEBUG - Login page title retrieved: OrangeHRM
+00:54:49 [TestNG-test-Test-7] DEBUG - isDisplayed [By.xpath: //div[@class='orangehrm-login-branding']/img] → true
+00:54:49 [TestNG-test-Test-7] DEBUG - Company logo displayed -> true
+00:54:49 [TestNG-test-Test-7] DEBUG - Company logo visible: true
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Apr 12, 2026 12:54:41 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+Apr 12, 2026 12:54:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+Apr 12, 2026 12:54:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+Apr 12, 2026 12:54:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+Apr 12, 2026 12:54:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+Apr 12, 2026 12:54:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+Apr 12, 2026 12:54:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+Apr 12, 2026 12:54:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+Apr 12, 2026 12:54:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+Apr 12, 2026 12:54:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="testLogin" classname="com.orangehrm.ui.testcases.TS000_DemoTests" time="0.283">
+    <system-out><![CDATA[00:54:49 [TestNG-test-Test-7] INFO  - Company logo visibility validated
+00:54:49 [TestNG-test-Test-2] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-2 ==========
+00:54:49 [TestNG-test-Test-2] INFO  - Closing browser...
+00:54:50 [TestNG-test-Test-7] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-7 ==========
+00:54:50 [TestNG-test-Test-7] INFO  - Closing browser...
+00:54:50 [TestNG-test-Test-8] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:50 [TestNG-test-Test-8] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (dd450972277a4f0f5c0318d0b674e315)
+00:54:50 [TestNG-test-Test-8] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (dd450972277a4f0f5c0318d0b674e315)
+00:54:50 [TestNG-test-Test-8] INFO  - Test started: verifyInvalidLogin
+00:54:50 [TestNG-test-Test-8] INFO  - Attempting invalid login with user: wrongUser
+00:54:50 [TestNG-test-Test-8] INFO  - Attempting invalid login with user: wrong
+00:54:50 [TestNG-test-Test-8] INFO  - Typing started for locator: By.xpath: //input[@name='username'] with value: wrong
+00:54:50 [TestNG-test-Test-5] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:50 [TestNG-test-Test-5] INFO  - Setting up page objects and performing login
+00:54:50 [TestNG-test-Test-5] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (a4bbf963b2ec1b4395e8e425709a1132)
+00:54:50 [TestNG-test-Test-5] INFO  - Performing login with user: Admin
+00:54:50 [TestNG-test-Test-5] INFO  - Typing started for locator: By.xpath: //input[@name='username'] with value: Admin
+00:54:50 [TestNG-test-Test-6] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:50 [TestNG-test-Test-6] INFO  - Setting up page objects and performing login
+00:54:50 [TestNG-test-Test-6] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (08e7031c61c65e832ac1eb5e15b7c8b6)
+00:54:50 [TestNG-test-Test-6] INFO  - Performing login with user: Admin
+00:54:50 [TestNG-test-Test-6] INFO  - Typing started for locator: By.xpath: //input[@name='username'] with value: Admin
+00:54:50 [TestNG-test-Test-4] INFO  - Typing successful for locator: By.xpath: //input[@name='username']
+00:54:50 [TestNG-test-Test-4] INFO  - Typing started for locator: By.xpath: //input[@name='password'] with value: admin123
+00:54:51 [TestNG-test-Test-1] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:51 [TestNG-test-Test-1] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (3dbab90045effc87b0f5b9679ed59ece)
+00:54:51 [TestNG-test-Test-1] DEBUG - Retrieving login page title
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCompanyLogoDisplayed" classname="com.orangehrm.ui.testcases.TS001_LoginPageTests" time="0.899"/>
+  <testcase name="verifyPageTitle" classname="com.orangehrm.ui.testcases.TS001_LoginPageTests" time="0.117">
+    <system-out><![CDATA[00:54:52 [TestNG-test-Test-1] DEBUG - Login page title retrieved: OrangeHRM
+00:54:52 [TestNG-test-Test-1] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-1 ==========
+00:54:52 [TestNG-test-Test-1] INFO  - Closing browser...
+00:54:52 [TestNG-test-Test-4] INFO  - Typing successful for locator: By.xpath: //input[@name='password']
+00:54:52 [TestNG-test-Test-4] INFO  - Click started for locator: By.xpath: //button[@type='submit']
+00:54:53 [TestNG-test-Test-5] INFO  - Typing successful for locator: By.xpath: //input[@name='username']
+00:54:53 [TestNG-test-Test-5] INFO  - Typing started for locator: By.xpath: //input[@name='password'] with value: admin123
+00:54:53 [TestNG-test-Test-6] INFO  - Typing successful for locator: By.xpath: //input[@name='username']
+00:54:53 [TestNG-test-Test-6] INFO  - Typing started for locator: By.xpath: //input[@name='password'] with value: admin123
+00:54:53 [TestNG-test-Test-9] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:54 [TestNG-test-Test-9] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (fd403c9c84be823d709df527e27b61bc)
+00:54:54 [TestNG-test-Test-9] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (fd403c9c84be823d709df527e27b61bc)
+00:54:54 [TestNG-test-Test-9] INFO  - Test started: verifyPageTitle
+00:54:54 [TestNG-test-Test-9] DEBUG - Retrieving login page title
+00:54:54 [TestNG-test-Test-9] DEBUG - Login page title retrieved: OrangeHRM
+00:54:54 [TestNG-test-Test-9] DEBUG - Login page title retrieved: OrangeHRM
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidLogin[wrong, wrong](1)" classname="com.orangehrm.ui.testcases.TS001_LoginPageTests" time="5.088">
+    <system-out><![CDATA[00:54:54 [TestNG-test-Test-9] INFO  - Login page title exact match validated
+00:54:54 [TestNG-test-Test-9] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-9 ==========
+00:54:54 [TestNG-test-Test-9] INFO  - Closing browser...
+00:54:54 [TestNG-test-Test-8] INFO  - Typing successful for locator: By.xpath: //input[@name='username']
+00:54:54 [TestNG-test-Test-8] INFO  - Typing started for locator: By.xpath: //input[@name='password'] with value: wrong
+00:54:54 [TestNG-test-Test-5] INFO  - Typing successful for locator: By.xpath: //input[@name='password']
+00:54:54 [TestNG-test-Test-5] INFO  - Click started for locator: By.xpath: //button[@type='submit']
+00:54:54 [TestNG-test-Test-6] INFO  - Typing successful for locator: By.xpath: //input[@name='password']
+00:54:54 [TestNG-test-Test-6] INFO  - Click started for locator: By.xpath: //button[@type='submit']
+00:54:54 [TestNG-test-Test-6] DEBUG - Highlighting element [By.xpath: //button[@type='submit']] with status: SUCCESS
+00:54:55 [TestNG-test-Test-8] INFO  - Typing successful for locator: By.xpath: //input[@name='password']
+00:54:55 [TestNG-test-Test-8] INFO  - Click started for locator: By.xpath: //button[@type='submit']
+00:54:55 [TestNG-test-Test-3] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:55 [TestNG-test-Test-3] INFO  - Setting up page objects and performing login
+00:54:55 [TestNG-test-Test-3] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (384a254adafa8e61153fec0635a474dd)
+00:54:55 [TestNG-test-Test-3] INFO  - Performing login with user: Admin
+00:54:55 [TestNG-test-Test-3] INFO  - Typing started for locator: By.xpath: //input[@name='username'] with value: Admin
+00:54:55 [TestNG-test-Test-10] INFO  - ========== TEST SETUP COMPLETED ==========
+00:54:55 [TestNG-test-Test-10] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (fcbdecad762d5e8f2efb4cbcbc6505b1)
+00:54:55 [TestNG-test-Test-10] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (fcbdecad762d5e8f2efb4cbcbc6505b1)
+00:54:55 [TestNG-test-Test-10] INFO  - Test started: verifySuccessfulLogin
+00:54:55 [TestNG-test-Test-10] DEBUG - Retrieving login page title
+00:54:55 [TestNG-test-Test-10] DEBUG - Login page title retrieved: OrangeHRM
+00:54:55 [TestNG-test-Test-10] DEBUG - Login page title retrieved: OrangeHRM
+00:54:55 [TestNG-test-Test-10] INFO  - Login page title validated
+00:54:55 [TestNG-test-Test-10] INFO  - Performing login with user: Admin
+00:54:55 [TestNG-test-Test-10] INFO  - Performing login with user: Admin
+00:54:55 [TestNG-test-Test-10] INFO  - Typing started for locator: By.xpath: //input[@name='username'] with value: Admin
+00:54:55 [TestNG-test-Test-4] DEBUG - Highlighting element [By.xpath: //button[@type='submit']] with status: SUCCESS
+00:54:56 [TestNG-test-Test-5] DEBUG - Highlighting element [By.xpath: //button[@type='submit']] with status: SUCCESS
+00:54:57 [TestNG-test-Test-3] INFO  - Typing successful for locator: By.xpath: //input[@name='username']
+00:54:57 [TestNG-test-Test-3] INFO  - Typing started for locator: By.xpath: //input[@name='password'] with value: admin123
+00:54:57 [TestNG-test-Test-8] DEBUG - Highlighting element [By.xpath: //button[@type='submit']] with status: SUCCESS
+00:54:58 [TestNG-test-Test-10] INFO  - Typing successful for locator: By.xpath: //input[@name='username']
+00:54:58 [TestNG-test-Test-10] INFO  - Typing started for locator: By.xpath: //input[@name='password'] with value: admin123
+00:54:59 [TestNG-test-Test-8] WARN  - HighlightWithFlash failed for locator: By.xpath: //button[@type='submit']
+org.openqa.selenium.NoSuchElementException: no such element: element not found
+  (Session info: chrome=146.0.7680.166)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fcbdecad762d5e8f2efb4cbcbc6505b1, executeScript {args=[{element-6066-11e4-a52e-4f735466cecf=f.AF72EBDAC74E949C150D0F1D4E9E79EE.d.C5039C28AE627AB1CF2739E2E09E258B.e.34}], script=arguments[0].style.border='3px solid yellow'}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.166, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\vijay\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50650}, goog:processID: 3520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50650/devtoo..., se:cdpVersion: 146.0.7680.166, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fcbdecad762d5e8f2efb4cbcbc6505b1
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:535)
+	at com.orangehrm.utilities.JavaScriptUtilities.setBorder(JavaScriptUtilities.java:137)
+	at com.orangehrm.utilities.JavaScriptUtilities.flashElement(JavaScriptUtilities.java:155)
+	at com.orangehrm.actiondriver.ActionDriver.highlightWithFlash(ActionDriver.java:302)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:37)
+	at com.orangehrm.webpages.Login_Page.loginToAppWithInvalidCredentials(Login_Page.java:48)
+	at com.orangehrm.ui.testcases.TS001_LoginPageTests.verifyInvalidLogin(TS001_LoginPageTests.java:70)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:54:59 [TestNG-test-Test-8] INFO  - Click successful for locator: By.xpath: //button[@type='submit']
+00:54:59 [TestNG-test-Test-8] INFO  - Getting text for locator: By.xpath: //p[text()='Invalid credentials']
+00:54:59 [TestNG-test-Test-3] INFO  - Typing successful for locator: By.xpath: //input[@name='password']
+00:54:59 [TestNG-test-Test-3] INFO  - Click started for locator: By.xpath: //button[@type='submit']
+00:55:00 [TestNG-test-Test-10] INFO  - Typing successful for locator: By.xpath: //input[@name='password']
+00:55:00 [TestNG-test-Test-10] INFO  - Click started for locator: By.xpath: //button[@type='submit']
+00:55:00 [TestNG-test-Test-8] DEBUG - Text retrieved: Invalid credentials
+00:55:00 [TestNG-test-Test-8] DEBUG - Invalid login error message: Invalid credentials
+00:55:00 [TestNG-test-Test-8] DEBUG - Error message returned: Invalid credentials
+00:55:00 [TestNG-test-Test-8] INFO  - Invalid login error message validated
+]]></system-out>
+  </testcase>
+  <testcase name="verifySuccessfulLogin" classname="com.orangehrm.ui.testcases.TS001_LoginPageTests" time="0.36">
+    <system-out><![CDATA[00:55:33 [TestNG-test-Test-3] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-3 ==========
+00:55:33 [TestNG-test-Test-3] INFO  - Closing browser...
+00:55:33 [TestNG-test-Test-10] WARN  - HighlightWithFlash failed for locator: By.xpath: //button[@type='submit']
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //button[@type='submit']
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.166, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\vijay\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50650}, goog:processID: 3520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50650/devtoo..., se:cdpVersion: 146.0.7680.166, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fcbdecad762d5e8f2efb4cbcbc6505b1
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
+	at com.orangehrm.actiondriver.ActionDriver.highlightWithFlash(ActionDriver.java:296)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:37)
+	at com.orangehrm.webpages.Login_Page.loginToApp(Login_Page.java:38)
+	at com.orangehrm.ui.testcases.TS001_LoginPageTests.verifySuccessfulLogin(TS001_LoginPageTests.java:38)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:55:33 [TestNG-test-Test-10] INFO  - Click successful for locator: By.xpath: //button[@type='submit']
+00:55:33 [TestNG-test-Test-10] INFO  - Login submitted for user: Admin
+00:55:33 [TestNG-test-Test-10] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (fcbdecad762d5e8f2efb4cbcbc6505b1)
+00:55:33 [TestNG-test-Test-10] DEBUG - Checking if user profile image is displayed
+00:55:33 [TestNG-test-Test-10] DEBUG - isDisplayed [By.xpath: //span[@class='oxd-userdropdown-tab']/img] → true
+00:55:33 [TestNG-test-Test-10] DEBUG - User profile image displayed -> true
+00:55:33 [TestNG-test-Test-10] DEBUG - Is user profile image displayed: true
+00:55:33 [TestNG-test-Test-10] INFO  - Login successful - user profile image is displayed
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidLogin[wrongUser, wrongPassword](2)" classname="com.orangehrm.ui.testcases.TS001_LoginPageTests" time="2.97">
+    <system-out><![CDATA[00:55:33 [TestNG-test-Test-10] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-10 ==========
+00:55:33 [TestNG-test-Test-10] INFO  - Closing browser...
+00:55:33 [TestNG-test-Test-3] INFO  - Browser closed successfully.
+00:55:33 [TestNG-test-Test-3] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-3
+00:55:33 [TestNG-test-Test-3] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:55:33 [TestNG-test-Test-10] INFO  - Browser closed successfully.
+00:55:33 [TestNG-test-Test-10] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-10
+00:55:33 [TestNG-test-Test-10] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:55:40 [TestNG-test-Test-8] INFO  - ========== TEST SETUP COMPLETED ==========
+00:55:40 [TestNG-test-Test-8] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (838e9458ea4ad6a7b1893bcde7797fa7)
+00:55:40 [TestNG-test-Test-8] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (838e9458ea4ad6a7b1893bcde7797fa7)
+00:55:40 [TestNG-test-Test-8] INFO  - Test started: verifyInvalidLogin
+00:55:40 [TestNG-test-Test-8] INFO  - Attempting invalid login with user: wrongUser
+00:55:40 [TestNG-test-Test-8] INFO  - Attempting invalid login with user: wrongUser
+00:55:40 [TestNG-test-Test-8] INFO  - Typing started for locator: By.xpath: //input[@name='username'] with value: wrongUser
+00:55:41 [TestNG-test-Test-8] INFO  - Typing successful for locator: By.xpath: //input[@name='username']
+00:55:41 [TestNG-test-Test-8] INFO  - Typing started for locator: By.xpath: //input[@name='password'] with value: wrongPassword
+00:55:41 [TestNG-test-Test-8] INFO  - Typing successful for locator: By.xpath: //input[@name='password']
+00:55:41 [TestNG-test-Test-8] INFO  - Click started for locator: By.xpath: //button[@type='submit']
+00:55:41 [TestNG-test-Test-8] DEBUG - Highlighting element [By.xpath: //button[@type='submit']] with status: SUCCESS
+00:55:43 [TestNG-test-Test-8] DEBUG - Highlight applied successfully on: By.xpath: //button[@type='submit']
+00:55:43 [TestNG-test-Test-8] INFO  - Click successful for locator: By.xpath: //button[@type='submit']
+00:55:43 [TestNG-test-Test-8] INFO  - Getting text for locator: By.xpath: //p[text()='Invalid credentials']
+00:55:43 [TestNG-test-Test-8] DEBUG - Text retrieved: Invalid credentials
+00:55:43 [TestNG-test-Test-8] DEBUG - Invalid login error message: Invalid credentials
+00:55:43 [TestNG-test-Test-8] DEBUG - Error message returned: Invalid credentials
+00:55:43 [TestNG-test-Test-8] INFO  - Invalid login error message validated
+]]></system-out>
+  </testcase>
+  <testcase name="verifyUserProfileImageDisplayed" classname="com.orangehrm.ui.testcases.TS002_HomePageTests" time="0.059">
+    <system-out><![CDATA[00:55:00 [TestNG-test-Test-8] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-8 ==========
+00:55:00 [TestNG-test-Test-8] INFO  - Closing browser...
+00:55:00 [TestNG-test-Test-3] DEBUG - Highlighting element [By.xpath: //button[@type='submit']] with status: SUCCESS
+00:55:01 [TestNG-test-Test-1] INFO  - Browser closed successfully.
+00:55:01 [TestNG-test-Test-1] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-1
+00:55:01 [TestNG-test-Test-1] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:55:02 [TestNG-test-Test-10] DEBUG - Highlighting element [By.xpath: //button[@type='submit']] with status: SUCCESS
+00:55:02 [TestNG-test-Test-2] INFO  - Browser closed successfully.
+00:55:02 [TestNG-test-Test-2] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-2
+00:55:02 [TestNG-test-Test-2] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:55:02 [TestNG-test-Test-9] INFO  - Browser closed successfully.
+00:55:02 [TestNG-test-Test-9] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-9
+00:55:02 [TestNG-test-Test-9] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:55:02 [TestNG-test-Test-7] INFO  - Browser closed successfully.
+00:55:02 [TestNG-test-Test-7] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-7
+00:55:02 [TestNG-test-Test-7] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:55:03 [TestNG-test-Test-8] INFO  - Browser closed successfully.
+00:55:03 [TestNG-test-Test-8] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-8
+00:55:03 [TestNG-test-Test-8] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:55:03 [TestNG-test-Test-8] INFO  - ========== TEST SETUP STARTED for thread: TestNG-test-Test-8 ==========
+00:55:03 [TestNG-test-Test-8] INFO  - Browser: chrome
+00:55:03 [TestNG-test-Test-8] INFO  - Application URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+00:55:03 [TestNG-test-Test-8] INFO  - Implicit Wait: 10 seconds
+00:55:03 [TestNG-test-Test-8] INFO  - Initializing browser: chrome for thread: TestNG-test-Test-8
+00:55:26 [TestNG-test-Test-4] WARN  - HighlightWithFlash failed for locator: By.xpath: //button[@type='submit']
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //button[@type='submit']
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.166, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\vijay\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50651}, goog:processID: 20068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50651/devtoo..., se:cdpVersion: 146.0.7680.166, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0cd14ef1b4baf0b7a5ae49a8e15b0ca5
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
+	at com.orangehrm.actiondriver.ActionDriver.highlightWithFlash(ActionDriver.java:296)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:37)
+	at com.orangehrm.webpages.Login_Page.loginToApp(Login_Page.java:38)
+	at com.orangehrm.ui.testcases.TS002_HomePageTests.setUpPages(TS002_HomePageTests.java:26)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:55:26 [TestNG-test-Test-4] INFO  - Click successful for locator: By.xpath: //button[@type='submit']
+00:55:26 [TestNG-test-Test-4] INFO  - Login submitted for user: Admin
+00:55:26 [TestNG-test-Test-4] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (0cd14ef1b4baf0b7a5ae49a8e15b0ca5)
+00:55:26 [TestNG-test-Test-4] INFO  - Login completed in setup; home page initialized
+00:55:26 [TestNG-test-Test-4] INFO  - Test started: verifyLogout
+00:55:26 [TestNG-test-Test-4] INFO  - Performing logout
+00:55:26 [TestNG-test-Test-4] INFO  - Click started for locator: By.xpath: //span[@class='oxd-userdropdown-tab']/img
+00:55:26 [TestNG-test-Test-4] DEBUG - Highlighting element [By.xpath: //span[@class='oxd-userdropdown-tab']/img] with status: SUCCESS
+00:55:27 [TestNG-test-Test-5] WARN  - HighlightWithFlash failed for locator: By.xpath: //button[@type='submit']
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //button[@type='submit']
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.166, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\vijay\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55890}, goog:processID: 25112, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55890/devtoo..., se:cdpVersion: 146.0.7680.166, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a4bbf963b2ec1b4395e8e425709a1132
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
+	at com.orangehrm.actiondriver.ActionDriver.highlightWithFlash(ActionDriver.java:296)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:37)
+	at com.orangehrm.webpages.Login_Page.loginToApp(Login_Page.java:38)
+	at com.orangehrm.ui.testcases.TS002_HomePageTests.setUpPages(TS002_HomePageTests.java:26)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:55:27 [TestNG-test-Test-5] INFO  - Click successful for locator: By.xpath: //button[@type='submit']
+00:55:27 [TestNG-test-Test-5] INFO  - Login submitted for user: Admin
+00:55:27 [TestNG-test-Test-5] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (a4bbf963b2ec1b4395e8e425709a1132)
+00:55:27 [TestNG-test-Test-5] INFO  - Login completed in setup; home page initialized
+00:55:27 [TestNG-test-Test-5] INFO  - Test started: verifyNavigationToMyInfo
+00:55:27 [TestNG-test-Test-5] INFO  - Navigating to My Info page
+00:55:27 [TestNG-test-Test-5] INFO  - Attempting to click on menu option: My Info
+00:55:27 [TestNG-test-Test-5] DEBUG - Menu option 'My Info' found, performing click
+00:55:27 [TestNG-test-Test-6] WARN  - HighlightWithFlash failed for locator: By.xpath: //button[@type='submit']
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //button[@type='submit']
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.166, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\vijay\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64777}, goog:processID: 25032, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64777/devtoo..., se:cdpVersion: 146.0.7680.166, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 08e7031c61c65e832ac1eb5e15b7c8b6
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
+	at com.orangehrm.actiondriver.ActionDriver.highlightWithFlash(ActionDriver.java:296)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:37)
+	at com.orangehrm.webpages.Login_Page.loginToApp(Login_Page.java:38)
+	at com.orangehrm.ui.testcases.TS002_HomePageTests.setUpPages(TS002_HomePageTests.java:26)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:55:27 [TestNG-test-Test-6] INFO  - Click successful for locator: By.xpath: //button[@type='submit']
+00:55:27 [TestNG-test-Test-6] INFO  - Login submitted for user: Admin
+00:55:27 [TestNG-test-Test-6] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (08e7031c61c65e832ac1eb5e15b7c8b6)
+00:55:27 [TestNG-test-Test-6] INFO  - Login completed in setup; home page initialized
+00:55:27 [TestNG-test-Test-6] INFO  - Test started: verifyUserProfileImageDisplayed
+00:55:27 [TestNG-test-Test-6] DEBUG - Checking if user profile image is displayed
+00:55:27 [TestNG-test-Test-6] DEBUG - isDisplayed [By.xpath: //span[@class='oxd-userdropdown-tab']/img] → true
+00:55:27 [TestNG-test-Test-6] DEBUG - User profile image displayed -> true
+00:55:27 [TestNG-test-Test-6] DEBUG - isUserProfileImageDisplayed -> true
+00:55:27 [TestNG-test-Test-6] INFO  - User profile image validated as displayed
+]]></system-out>
+    <system-err><![CDATA[Apr 12, 2026 12:55:05 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 145; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verifyNavigationToMyInfo" classname="com.orangehrm.ui.testcases.TS002_HomePageTests" time="1.446">
+    <system-out><![CDATA[00:55:27 [TestNG-test-Test-6] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-6 ==========
+00:55:27 [TestNG-test-Test-6] INFO  - Closing browser...
+00:55:28 [TestNG-test-Test-6] INFO  - Browser closed successfully.
+00:55:28 [TestNG-test-Test-6] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-6
+00:55:28 [TestNG-test-Test-6] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:55:29 [TestNG-test-Test-5] INFO  - Navigation to My Info attempted
+00:55:29 [TestNG-test-Test-5] INFO  - Navigated to My Info page
+]]></system-out>
+  </testcase>
+  <testcase name="verifyHomePageOptions" classname="com.orangehrm.ui.testcases.TS002_HomePageTests" time="0.166">
+    <system-out><![CDATA[00:55:29 [TestNG-test-Test-5] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-5 ==========
+00:55:29 [TestNG-test-Test-5] INFO  - Closing browser...
+00:55:29 [TestNG-test-Test-4] WARN  - HighlightWithFlash failed for locator: By.xpath: //span[@class='oxd-userdropdown-tab']/img
+org.openqa.selenium.NoSuchElementException: no such element: element not found
+  (Session info: chrome=146.0.7680.166)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a4bbf963b2ec1b4395e8e425709a1132, executeScript {args=[{element-6066-11e4-a52e-4f735466cecf=f.B7EBA831A3FAFFAE1920CCE1965D4940.d.EC632365F314E800F062B63F02D6BB30.e.37}, ], script=arguments[0].setAttribute('style', arguments[1]);}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.166, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\vijay\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55890}, goog:processID: 25112, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55890/devtoo..., se:cdpVersion: 146.0.7680.166, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a4bbf963b2ec1b4395e8e425709a1132
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:535)
+	at com.orangehrm.utilities.JavaScriptUtilities.revertStyle(JavaScriptUtilities.java:145)
+	at com.orangehrm.actiondriver.ActionDriver.highlightWithFlash(ActionDriver.java:311)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:37)
+	at com.orangehrm.webpages.Home_Page.logout(Home_Page.java:83)
+	at com.orangehrm.ui.testcases.TS002_HomePageTests.verifyLogout(TS002_HomePageTests.java:65)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:55:29 [TestNG-test-Test-4] INFO  - Click successful for locator: By.xpath: //span[@class='oxd-userdropdown-tab']/img
+00:55:29 [TestNG-test-Test-4] DEBUG - User profile image clicked to open dropdown
+00:55:29 [TestNG-test-Test-4] INFO  - Click started for locator: By.xpath: //ul[@class='oxd-dropdown-menu']/li[4]
+00:55:29 [TestNG-test-Test-5] INFO  - Browser closed successfully.
+00:55:29 [TestNG-test-Test-5] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-5
+00:55:29 [TestNG-test-Test-5] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:55:30 [TestNG-test-Test-4] DEBUG - Highlighting element [By.xpath: //ul[@class='oxd-dropdown-menu']/li[4]] with status: SUCCESS
+00:55:33 [TestNG-test-Test-3] WARN  - HighlightWithFlash failed for locator: By.xpath: //button[@type='submit']
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //button[@type='submit']
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.166, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\vijay\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54875}, goog:processID: 25588, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54875/devtoo..., se:cdpVersion: 146.0.7680.166, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 384a254adafa8e61153fec0635a474dd
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
+	at com.orangehrm.actiondriver.ActionDriver.highlightWithFlash(ActionDriver.java:296)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:37)
+	at com.orangehrm.webpages.Login_Page.loginToApp(Login_Page.java:38)
+	at com.orangehrm.ui.testcases.TS002_HomePageTests.setUpPages(TS002_HomePageTests.java:26)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:55:33 [TestNG-test-Test-3] INFO  - Click successful for locator: By.xpath: //button[@type='submit']
+00:55:33 [TestNG-test-Test-3] INFO  - Login submitted for user: Admin
+00:55:33 [TestNG-test-Test-3] INFO  - Home_Page initialized with driver: ChromeDriver: chrome on windows (384a254adafa8e61153fec0635a474dd)
+00:55:33 [TestNG-test-Test-3] INFO  - Login completed in setup; home page initialized
+00:55:33 [TestNG-test-Test-3] INFO  - Test started: verifyHomePageOptions
+00:55:33 [TestNG-test-Test-3] DEBUG - Retrieving home page menu options
+00:55:33 [TestNG-test-Test-3] DEBUG - Fetching text from elements with locator: By.xpath: //ul[@class='oxd-main-menu']/li/a/span
+00:55:33 [TestNG-test-Test-3] DEBUG - Found 12 text items for locator By.xpath: //ul[@class='oxd-main-menu']/li/a/span
+00:55:33 [TestNG-test-Test-3] DEBUG - Home page options retrieved: count = 12
+00:55:33 [TestNG-test-Test-3] DEBUG - Home page options count -> 12
+00:55:33 [TestNG-test-Test-3] INFO  - Home page menu options validated; count = 12
+]]></system-out>
+  </testcase>
+  <testcase name="verifyLogout" classname="com.orangehrm.ui.testcases.TS002_HomePageTests" time="21.008">
+    <system-out><![CDATA[00:55:43 [TestNG-test-Test-8] INFO  - ========== TEST TEARDOWN STARTED for thread: TestNG-test-Test-8 ==========
+00:55:43 [TestNG-test-Test-8] INFO  - Closing browser...
+00:55:43 [TestNG-test-Test-8] INFO  - Browser closed successfully.
+00:55:43 [TestNG-test-Test-8] DEBUG - ThreadLocal driver removed for thread: TestNG-test-Test-8
+00:55:43 [TestNG-test-Test-8] INFO  - ========== TEST TEARDOWN COMPLETED ==========
+00:56:01 [TestNG-test-Test-4] WARN  - HighlightWithFlash failed for locator: By.xpath: //ul[@class='oxd-dropdown-menu']/li[4]
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //ul[@class='oxd-dropdown-menu']/li[4]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.166, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\vijay\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50651}, goog:processID: 20068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50651/devtoo..., se:cdpVersion: 146.0.7680.166, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0cd14ef1b4baf0b7a5ae49a8e15b0ca5
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
+	at com.orangehrm.actiondriver.ActionDriver.highlightWithFlash(ActionDriver.java:296)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:37)
+	at com.orangehrm.webpages.Home_Page.logout(Home_Page.java:85)
+	at com.orangehrm.ui.testcases.TS002_HomePageTests.verifyLogout(TS002_HomePageTests.java:65)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:56:01 [TestNG-test-Test-4] INFO  - Click successful for locator: By.xpath: //ul[@class='oxd-dropdown-menu']/li[4]
+00:56:01 [TestNG-test-Test-4] INFO  - Logout option clicked
+00:56:01 [TestNG-test-Test-4] INFO  - Login_Page initialized with driver: ChromeDriver: chrome on windows (0cd14ef1b4baf0b7a5ae49a8e15b0ca5)
+00:56:01 [TestNG-test-Test-4] DEBUG - Checking if login button is displayed
+00:56:01 [TestNG-test-Test-4] DEBUG - isDisplayed [By.xpath: //button[@type='submit']] → true
+00:56:01 [TestNG-test-Test-4] DEBUG - Login button displayed -> true
+00:56:01 [TestNG-test-Test-4] DEBUG - isloginButtonDisplayed after logout -> true
+00:56:01 [TestNG-test-Test-4] INFO  - Logout validated; login button visible after logout
+]]></system-out>
+  </testcase>
+</testsuite>
